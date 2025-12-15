@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# SQLite database
+db/
+TopGamesDB.db
+
+# Helper / debug scripts
+check_db.py
+create_topgames_db.py
